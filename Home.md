@@ -40,3 +40,26 @@ Tables in the wiki:
 
 | col1 | col2 | col3 |
  --- | --- | ---
+
+
+## Kontoauszüge hochladen
+
+### Summary
+
+Für den vergangenen Monat müssen die Kontoauszüge als csv-Datei ins Elektronische Büro hochgeladen werden, um zu sehen, ob alle Eltern die entsprechenden Beiträge gezahlt haben. 
+
+### Prerequisites
+
+Die csv-Datei wird vom Finanzvorstand per Mail an die Beitragskontrolle zugesendet (Stand Dezember 2024). Die Datei muss lokal heruntergeladen und im z.B. Download-Ordner gespeichert werden. 
+### Steps
+1. Klicke links oben auf das Menü und wähle "Zahlungseingänge". ![Bildschirmfoto 2024-12-14 um 13.35.35.png](Screenshots Dokumentation/Bildschirmfoto 2024-12-14 um 13.35.35.png){ width=70% }
+2. Klicke auf das Menü rechts unterhalb des Logos und wähle "Import". Die folgende Seite sollte erscheinen: 
+3. Klicke auf "Kontoauszüge hinzufügen". Es öffnet sich der Finder / Explorer des Systems. 
+4. Navigiere zum entsprechenden Ordner, in dem die Kontoauszüge im csv-Format gespeichert wurden. Wähle diese aus.
+5. Klicke auf importieren. 
+_In this section provide the steps that the users need to follow to achieve the needed result. Make sure you focus on the exact steps that the user needs to perform._
+### Result
+Es sollte ein grünes Banner mit der Meldung "Daten wurden erfolgreich aktualisiert" erscheinen. 
+_In this section provide information on the expected result, once the user performs the steps of the task._
+### Example
+_In this section example on performing the steps to achieve the expected result._
